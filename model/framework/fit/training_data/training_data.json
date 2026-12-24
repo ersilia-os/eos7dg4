@@ -1,0 +1,654 @@
+{
+  "eos_id": "eos7dg4",
+  "slug": "ntd-rule",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "more_than_2_ester_groups",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "2_halo_pyridine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "acid_halide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "acyclic_c_c_o",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "acyl_cyanide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "acyl_hydrazine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "aldehyde",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "aliphatic_long_chain",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "alkyl_halide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "amidotetrazole",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "aniline",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "azepane",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "azido_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "azo_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "azocane",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "benzidine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "betaketo_anhydride",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "biotin_analogue",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "carbo_cation_anion",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "catechol",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "charged_oxygen_or_sulfur_atoms",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "chinone_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "chinone_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "conjugated_nitrile_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "crown_ether",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cumarine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cyanamide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cyanate_aminonitrile_thiocyanate",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cyanohydrins",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cycloheptane_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cycloheptane_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cyclooctane_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "cyclooctane_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "diaminobenzene_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "diaminobenzene_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "diaminobenzene_c",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "diazo_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "diketo_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "disulphide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "enamine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "ester_of_hobt",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "four_member_lactones",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "halogenated_ring_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "halogenated_ring_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "heavy_metal",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "het_c_het_not_in_ring",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "hydantoin",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "hydrazine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "hydroquinone",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "hydroxamic_acid",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "imine_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "imine_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "iodine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "isocyanate",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "isolated_alkene",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "ketene",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "methylidene_1_3_dithiole",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "michael_acceptor_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "michael_acceptor_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "michael_acceptor_c",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "michael_acceptor_d",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "michael_acceptor_e",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_oxide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_acyl_2_amino_5_mercapto_1_3_4_thiadiazole",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_c_halo",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_halo",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_hydroxyl_pyridine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "nitro_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_nitroso",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "oxime_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "oxime_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "oxygen_nitrogen_single_bond",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "perfluorinated_chain",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "peroxide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "phenol_ester",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "phenyl_carbonate",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "phosphor",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "phthalimide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "polycyclic_aromatic_hydrocarbon_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "polycyclic_aromatic_hydrocarbon_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "polycyclic_aromatic_hydrocarbon_c",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "polyene",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "quaternary_nitrogen_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "quaternary_nitrogen_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "quaternary_nitrogen_c",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "saponine_derivative",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "silicon_halogen",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "stilbene",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulfinic_acid",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulfonic_acid_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulfonic_acid_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulfonyl_cyanide",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulfur_oxygen_single_bond",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulphate",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "sulphur_nitrogen_single_bond",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thiobenzothiazole_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thiobenzothiazole_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thiocarbonyl_group",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thioester",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thiol_a",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "thiol_b",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "three_membered_heterocycle",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "triflate",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "triphenyl_methylsilyl",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "triple_bond",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    },
+    {
+      "name": "n_hits",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "NTD rule, a property filter; nothing fitted."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and coverage table)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
